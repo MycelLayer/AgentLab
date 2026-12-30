@@ -32,6 +32,13 @@ A label file has two entries. The first color is valid. The second is malformed.
 
 **Next question.** Does explicitly asking for a valid first entry and an invalid second entry improve the agent's tests? Record the first attempt even if it already passes.
 
+## Giving back to contributors
+
+The [Reciprocal OSS Program](RECIPROCITY.md) gives up to three weekly work sessions to open-source projects maintained by past Mycel contributors. Live work follows the upstream project's rules. The local exercises above stay offline.
+
+- [Eligible projects](CONTRIBUTORS.md) · [Weekly log](WEEKLY-BUDGET.md) · [Outbound PRs](OUTBOUND-PRS.md)
+- [Session 001 · A phone hidden between two words](training/001-trendatlas.md) · [Lessons for Mycel](LESSONS-LEARNED.md)
+
 ## Publishing boundary
 
 Use public evidence and material cleared for public release. Link to the original contribution. Keep private conversations, credentials, personal profiles and unpublished security details out of the record. Attribute AI use only when disclosed for that specific contribution. Run exercises in disposable copies. They never require opening a PR, claiming an issue or changing a live repository.
