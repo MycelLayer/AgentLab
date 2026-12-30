@@ -1,2 +1,37 @@
 # AgentLab
-Public field notes, training exercises and reproducible evaluations for AI coding agents working on Mycel.
+
+[繁體中文](README.zh-TW.md) · [Mycel](https://github.com/MycelLayer/Mycel) · [New training record](templates/run.md)
+
+**What does a coding agent need to see before it can deliver a change we can verify?** We keep the task, the agent's first attempt, our feedback and the next result in Markdown. Training here means practicing with instructions and feedback. We make no claims about changes to model weights.
+
+## Start with a real mistake
+
+A label file has two entries. The first color is valid. The second is malformed. A tool that writes labels as it reads them can leave the repository half updated. How would you prove that **zero writes** occurred?
+
+| If you're here to… | Start here |
+| --- | --- |
+| Give an agent a task | [Exercise 001 · Validate before writing](exercises/001-label-colors.md) |
+| Judge a solution or reproduce the reference change | [Evaluation 001 · A valid first entry can hide a failure](evaluations/001-label-colors.md) |
+| Compare the first attempt with a retry | [Copy the run template](templates/run.md) |
+| See how contributors responded to our public tasks | [Observation 001 · Eight issues, three merged PRs](observations/001-first-eight.md) |
+
+## How we practice
+
+1. Give the agent **only the exercise** and a clean copy of the specified source. Keep the evaluation and upstream solution out of its context.
+2. Save the first patch and test results before giving feedback. Record failed and incomplete attempts too.
+3. Change one instruction, retry from the same source, and run the same checks. Note any other changes that could explain the outcome.
+4. Copy the [template](templates/run.md) to `runs/YYYY-MM-DD-001-short-name.md` with a unique name. Link the completed record below.
+
+## Evidence so far
+
+| Record | What we measured | Result |
+| --- | --- | --- |
+| [Public observation 001](observations/001-first-eight.md) | Original eight issues with a merged external PR by the cutoff | 3 of 8 |
+| [Reference replay 001](evaluations/001-label-colors.md) | Whether the added tests expose the old behavior and pass after the fix | Reproduced |
+| First independent agent run | Whether the agent catches partial writes before feedback | Pending |
+
+**Next question.** Does explicitly asking for a valid first entry and an invalid second entry improve the agent's tests? Record the first attempt even if it already passes.
+
+## Publishing boundary
+
+Use public evidence and material cleared for public release. Link to the original contribution. Keep private conversations, credentials, personal profiles and unpublished security details out of the record. Attribute AI use only when disclosed for that specific contribution. Run exercises in disposable copies. They never require opening a PR, claiming an issue or changing a live repository.
