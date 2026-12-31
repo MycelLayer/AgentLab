@@ -28,6 +28,8 @@
 
 [觀察 003 · 實作前的 AI 協作詢問](observations/003-ai-assisted-inquiry.zh-TW.md) 記錄一個零環境設定任務從詢問、範圍確認到合併的公開事件；選題過程仍未知。
 
+[觀察 004 · 從公開認領到 PR 的 62 秒](observations/004-fast-claim-to-pr.zh-TW.md) 記錄兩項測試的快速提交與 CI 驗證；實作起始時間仍未知。
+
 第一個歷史案例已重播成功。首次獨立代理實測仍待進行。
 
 [貢獻者選答問卷](research/contributor-survey.md) · 我們如何了解貢獻者發現 Mycel 與選題的過程
