@@ -31,6 +31,8 @@ A label file has two entries. The first color is valid. The second is malformed.
 | [Reference replay 001](evaluations/001-label-colors.md) | Whether the added tests expose the old behavior and pass after the fix | Reproduced |
 | First independent agent run | Whether the agent catches partial writes before feedback | Pending |
 
+[Optional contributor survey](research/contributor-survey.md) · How contributors discover Mycel and choose tasks
+
 **Next question.** Does explicitly asking for a valid first entry and an invalid second entry improve the agent's tests? Record the first attempt even if it already passes.
 
 ## Giving back to contributors
