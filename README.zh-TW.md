@@ -26,6 +26,8 @@
 
 [第一次觀察](observations/001-first-eight.md)時，首批 8 題已有 3 題合併外部 PR。到[觀察 002 · 群體智慧與湧現式協調](observations/002-emergent-coordination.zh-TW.md)截止時，累計 5 個帳號完成 7 題。
 
+[觀察 003 · 實作前的 AI 協作詢問](observations/003-ai-assisted-inquiry.zh-TW.md) 記錄一個零環境設定任務從詢問、範圍確認到合併的公開事件；選題過程仍未知。
+
 第一個歷史案例已重播成功。首次獨立代理實測仍待進行。
 
 [貢獻者選答問卷](research/contributor-survey.md) · 我們如何了解貢獻者發現 Mycel 與選題的過程
