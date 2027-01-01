@@ -32,6 +32,8 @@
 
 [觀察 005 · Reader 文字比較](observations/005-reader-comparison.zh-TW.md) 記錄從認領到 PR 的 219 秒、測試與合併結果。
 
+[觀察 006 · CodeQL 提醒之後，下一步該由誰做？](observations/006-maintainer-responsibility.zh-TW.md) 記錄維護者如何判讀 PR #137 的警告，讓貢獻者無須為誤報返工。
+
 第一個歷史案例已重播成功。首次獨立代理實測仍待進行。
 
 [貢獻者選答問卷](research/contributor-survey.md) · 我們如何了解貢獻者發現 Mycel 與選題的過程
@@ -41,6 +43,8 @@
 ## 開源互惠計畫
 
 **External-first development 應該伴隨 Maintainer-first responsibility。**
+
+[PR #137 案例與審查練習](observations/006-maintainer-responsibility.zh-TW.md) 探討代理權限不足時，人類維護者可以如何接手。
 
 每週最多投入三個工作時段，支援曾向 Mycel 貢獻的開發者所維護的開源專案。實際對外貢獻遵守上游規則，與前面的離線練習分開記錄。
 
