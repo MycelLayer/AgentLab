@@ -30,6 +30,8 @@
 
 [觀察 004 · 從公開認領到 PR 的 62 秒](observations/004-fast-claim-to-pr.zh-TW.md) 記錄兩項測試的快速提交與 CI 驗證；實作起始時間仍未知。
 
+[觀察 005 · Reader 文字比較](observations/005-reader-comparison.zh-TW.md) 記錄從認領到 PR 的 219 秒、測試與合併結果。
+
 第一個歷史案例已重播成功。首次獨立代理實測仍待進行。
 
 [貢獻者選答問卷](research/contributor-survey.md) · 我們如何了解貢獻者發現 Mycel 與選題的過程
