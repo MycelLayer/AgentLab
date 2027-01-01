@@ -30,6 +30,7 @@ A label file has two entries. The first color is valid. The second is malformed.
 | [Observation 002 · Swarm intelligence and emergent coordination](observations/002-emergent-coordination.md) | Same eight issues at the later cutoff | 7 of 8 merged across 5 accounts |
 | [Observation 003 · AI-assisted inquiry before implementation](observations/003-ai-assisted-inquiry.md) | Public inquiry, scope confirmation and delivery for one zero-setup task | Merged; task-selection process unknown |
 | [Observation 004 · A 62-second claim-to-PR interval](observations/004-fast-claim-to-pr.md) | Public claim, PR and successful CI | Merged; implementation start unknown |
+| [Observation 005 · Reader comparison](observations/005-reader-comparison.md) | 219 seconds from claim to PR | Merged after 10 local tests and three hosted workflows passed |
 | [Reference replay 001](evaluations/001-label-colors.md) | Whether the added tests expose the old behavior and pass after the fix | Reproduced |
 | First independent agent run | Whether the agent catches partial writes before feedback | Pending |
 
