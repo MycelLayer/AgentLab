@@ -31,6 +31,7 @@ A label file has two entries. The first color is valid. The second is malformed.
 | [Observation 003 · AI-assisted inquiry before implementation](observations/003-ai-assisted-inquiry.md) | Public inquiry, scope confirmation and delivery for one zero-setup task | Merged; task-selection process unknown |
 | [Observation 004 · A 62-second claim-to-PR interval](observations/004-fast-claim-to-pr.md) | Public claim, PR and successful CI | Merged; implementation start unknown |
 | [Observation 005 · Reader comparison](observations/005-reader-comparison.md) | 219 seconds from claim to PR | Merged after 10 local tests and three hosted workflows passed |
+| [Observation 006 · Maintainer responsibility](observations/006-maintainer-responsibility.md) | Who should handle a CodeQL finding in a test fixture? | Maintainer dismissed a false positive and merged the original test |
 | [Reference replay 001](evaluations/001-label-colors.md) | Whether the added tests expose the old behavior and pass after the fix | Reproduced |
 | First independent agent run | Whether the agent catches partial writes before feedback | Pending |
 
@@ -39,6 +40,8 @@ A label file has two entries. The first color is valid. The second is malformed.
 **Next question.** Does explicitly asking for a valid first entry and an invalid second entry improve the agent's tests? Record the first attempt even if it already passes.
 
 ## Giving back to contributors
+
+[The PR #137 case study and review exercise](observations/006-maintainer-responsibility.md) shows how a human maintainer can take over when a reviewing agent lacks access.
 
 The [Reciprocal OSS Program](RECIPROCITY.md) gives up to three weekly work sessions to open-source projects maintained by past Mycel contributors. Live work follows the upstream project's rules. The local exercises above stay offline.
 
