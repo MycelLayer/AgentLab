@@ -40,6 +40,8 @@
 
 ## 開源互惠計畫
 
+**External-first development 應該伴隨 Maintainer-first responsibility。**
+
 每週最多投入三個工作時段，支援曾向 Mycel 貢獻的開發者所維護的開源專案。實際對外貢獻遵守上游規則，與前面的離線練習分開記錄。
 
 - [計畫規則](RECIPROCITY.md) · [候選專案](CONTRIBUTORS.md) · [每週紀錄](WEEKLY-BUDGET.md) · [對外 PR](OUTBOUND-PRS.md)
