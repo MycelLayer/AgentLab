@@ -32,6 +32,7 @@ A label file has two entries. The first color is valid. The second is malformed.
 | [Observation 004 · A 62-second claim-to-PR interval](observations/004-fast-claim-to-pr.md) | Public claim, PR and successful CI | Merged; implementation start unknown |
 | [Observation 005 · Reader comparison](observations/005-reader-comparison.md) | 219 seconds from claim to PR | Merged after 10 local tests and three hosted workflows passed |
 | [Observation 006 · Maintainer responsibility](observations/006-maintainer-responsibility.md) | Who should handle a CodeQL finding in a test fixture? | Maintainer dismissed a false positive and merged the original test |
+| [Observation 007 · Task selection](observations/007-task-selection.md) | New outside-facing tasks completed in ten hours | One author delivered all 11 code and test tasks |
 | [Reference replay 001](evaluations/001-label-colors.md) | Whether the added tests expose the old behavior and pass after the fix | Reproduced |
 | First independent agent run | Whether the agent catches partial writes before feedback | Pending |
 

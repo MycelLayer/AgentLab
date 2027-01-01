@@ -34,6 +34,8 @@
 
 [觀察 006 · CodeQL 提醒之後，下一步該由誰做？](observations/006-maintainer-responsibility.zh-TW.md) 記錄維護者如何判讀 PR #137 的警告，讓貢獻者無須為誤報返工。
 
+[觀察 007 · 任務類型與貢獻集中度](observations/007-task-selection.zh-TW.md) 記錄同一帳號完成全部 11 個程式與測試任務的現象。
+
 第一個歷史案例已重播成功。首次獨立代理實測仍待進行。
 
 [貢獻者選答問卷](research/contributor-survey.md) · 我們如何了解貢獻者發現 Mycel 與選題的過程
