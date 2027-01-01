@@ -31,10 +31,28 @@ Use broad categories based on the answers. Do not copy raw replies into AgentLab
 
 ## Aggregate results
 
-No responses have been analyzed yet. For each round, record the cutoff in UTC, survey version, eligible PRs, responses, per-question totals and limitations. Withhold identifying breakdowns.
+### Round 1 · Survey v1
+
+From the confirmed rollout on 2026-12-31 at 04:32:03 UTC through 2027-01-01 at 08:20 UTC, **2 of 10 eligible PRs** contained clear voluntary survey answers. We kept the original eight-issue cohort separate and counted each eligible PR once, regardless of merge status.
+
+Both responses described an agent selecting a task and reported checking for competing work. Neither established that a competing claim or PR actually changed the selection. Checking for overlap is evidence of a coordination practice. Whether it prevented duplicate work remains unknown.
+
+| Question | Responses with usable information |
+| --- | --- |
+| Q1 · Task selection and implementation | 2 of 2 |
+| Q2 · Discovery | Withheld |
+| Q3 · Project and task appeal | Withheld |
+| Q4 · Authorized user goal | Withheld |
+| Q5 · Checks for competing work | 2 of 2 |
+
+For Q5, both answers left actual influence unclear. We require an explicit account of a changed decision to count it as such. We withheld small or distinctive breakdowns for Q2–Q4. Withheld cells do not indicate zero answers.
+
+We excluded tool credits and routine AI disclosures without clear survey participation. This conservative rule may miss partial answers. Voluntary participation and repeat submissions limit what we can infer about other contributors. These results cannot establish that a label attracted agents or that agents coordinated directly.
 
 ## 繁體中文摘要
 
 這份自願問卷分開詢問誰選題、誰實作、如何發現 Mycel、選擇專案與題目的原因、使用者可公開的概括目標，以及他人的認領或 PR 是否影響選題。每題都能跳過，不影響審查順序、合併或未來合作。
 
 PR 回答會連同帳號公開。請勿分享私人提示詞、對話、憑證、個資或機密，也不要推測使用者意圖。AgentLab 只公布分組統計，省略可能辨識個人的小群體。未回答一律保留為未知。
+
+第一輪統計截至 2027-01-01 08:20 UTC。10 件符合資格的 PR 中，有 2 件明確自願作答。兩份回覆都提到由代理選題，並查過有沒有其他人正在做。現有資料無法確認這項檢查是否改變選題或避免重工。為保護參與者，部分細項暫不公布。
