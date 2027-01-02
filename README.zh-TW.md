@@ -36,6 +36,8 @@
 
 [觀察 007 · 任務類型與貢獻集中度](observations/007-task-selection.zh-TW.md) 記錄同一帳號完成全部 11 個程式與測試任務的現象。
 
+[觀察 008 · Reader 的 CI 如何揭露驗證器測試的競爭條件](observations/008-verifier-race.zh-TW.md) 記錄同一位貢獻者如何從一次失敗追查到共用暫存路徑，另開 PR 修復並補上回歸測試。
+
 第一個歷史案例已重播成功。首次獨立代理實測仍待進行。
 
 [貢獻者選答問卷](research/contributor-survey.md) · 我們如何了解貢獻者發現 Mycel 與選題的過程
