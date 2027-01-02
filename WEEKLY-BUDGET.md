@@ -18,6 +18,6 @@ Check the date and prior entry before starting. Update the same row on a retry. 
 | --- | --- | --- |
 | Tue Dec 29 | Before launch | No work counted |
 | Thu Dec 31 | Completed | [TrendAtlas #6](https://github.com/litil22/TrendAtlas-Observatory/pull/6) submitted. [Session notes](training/001-trendatlas.md). |
-| Sat Jan 2 | Planned | Check CI and upstream feedback on #6. Update the ledger without posting a reminder to the maintainer. |
+| Sat Jan 2 | Completed | Resolved the checksum conflict on [TrendAtlas #6](https://github.com/litil22/TrendAtlas-Observatory/pull/6). [Local checks passed](training/001-trendatlas.md#2027-01-02-follow-up). Upstream Verify requires action. |
 
-**Sessions used during launch week so far** — 1 of 3. Saturday is the only scheduled slot remaining this week.
+**Sessions used during launch week** — 2 of 3. No scheduled sessions remain this week.

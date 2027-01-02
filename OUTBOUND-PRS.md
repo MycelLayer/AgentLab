@@ -2,11 +2,11 @@
 
 [Program rules and metric definitions](RECIPROCITY.md) · [Eligible projects](CONTRIBUTORS.md)
 
-Snapshot on 2026-12-31 at 07:24 Taipei time. Each submission gets one row. Update its state in place when upstream decides.
+Outbound status checked on 2027-01-02 at 09:40 Taipei time. Inbound and coverage figures retain the 2026-12-31 07:24 Taipei launch snapshot. Each submission gets one row. Update its state in place when upstream decides.
 
 | Submitted (Taipei) | Incoming PR | Upstream request | Contribution | Status | Evidence |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-31 | [Mycel #91](https://github.com/MycelLayer/Mycel/pull/91) | [TrendAtlas #2](https://github.com/litil22/TrendAtlas-Observatory/issues/2) | [#6 · Traditional Chinese smartphone terms](https://github.com/litil22/TrendAtlas-Observatory/pull/6) | Open | [Tests and limitations](training/001-trendatlas.md) |
+| 2026-12-31 | [Mycel #91](https://github.com/MycelLayer/Mycel/pull/91) | [TrendAtlas #2](https://github.com/litil22/TrendAtlas-Observatory/issues/2) | [#6 · Traditional Chinese smartphone terms](https://github.com/litil22/TrendAtlas-Observatory/pull/6) | Open, conflict resolved · [Verify requires action](https://github.com/litil22/TrendAtlas-Observatory/actions/runs/53230792247) | [Tests and limitations](training/001-trendatlas.md#2027-01-02-follow-up) |
 
 | Measure | Snapshot |
 | --- | --- |

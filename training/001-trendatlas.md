@@ -42,4 +42,25 @@ git diff --check 0dfb240eaf6acba8f7197ff358937a24aa345ee0 HEAD
 
 ## Follow-up
 
-At the initial check, upstream [Verify](https://github.com/litil22/TrendAtlas-Observatory/actions/runs/52861505328) required maintainer approval. Check that run and review comments next. Keep the short form 手機 out of the dictionary unless stronger word-boundary evidence supports it. This narrow patch misses some valid short headlines.
+At the initial check, upstream [Verify](https://github.com/litil22/TrendAtlas-Observatory/actions/runs/52861505328) required maintainer approval. Keep the short form 手機 out of the dictionary unless stronger word-boundary evidence supports it. This narrow patch misses some valid short headlines.
+
+## 2027-01-02 Follow-up
+
+[PR #6](https://github.com/litil22/TrendAtlas-Observatory/pull/6) had no review requests for changes or unresolved threads. The only conflict with [v1.6.6](https://github.com/litil22/TrendAtlas-Observatory/commit/8227486306db76b2463290022f487125c771259e) was in MANIFEST.sha256. We merged that base into the existing fork branch and refreshed the three checksums for the source, built worker and tests. The [AI-assisted update](https://github.com/MycelLayer/TrendAtlas-Observatory/commit/ca31c2a35d418c4ca2ddc116ce71e27a35489db0) retains the original four-file scope. GitHub reported the PR mergeable and still open.
+
+**Lesson.** A clean source merge can leave stale checksums. Start with the new base manifest, rebuild the worker and verify every entry. Taking either side of the manifest unchanged would lose part of the update.
+
+Reproduce offline at the updated fork commit with Node.js 24.24.0 on Linux.
+
+```sh
+npm run build
+npm test
+node --check dist/server/index.js
+node --check dist/app.js
+sha256sum --quiet -c MANIFEST.sha256
+git diff --check 8227486306db76b2463290022f487125c771259e HEAD
+```
+
+All 175 tests passed with zero skips, including both synthetic Taiwan cases. Syntax, checksum and whitespace checks passed. The published tree matched the tested tree. No live providers were contacted. Node 20, Node 22 and the Python CI steps were not run locally.
+
+[Verify on the updated commit](https://github.com/litil22/TrendAtlas-Observatory/actions/runs/53230792247) returned `action_required`. Wait for upstream action or review. Keep follow-up work on #6.
